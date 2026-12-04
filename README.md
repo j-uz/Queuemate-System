@@ -140,7 +140,7 @@ UML Class Diagram
 
 The UML class diagram below shows QueueMate's main classes and their relationships. It includes the `QueueMate` interface class, `QueueManager`, `QueueTicket`, `Resident`, the abstract `BarangayService` class, and its three service subclasses: `ClearanceService`, `ResidencyService`, and `IndigencyService`. It also shows the queue-management relationships and the local record file used to save and load queue data.
 
-<img width="1918" height="1006" alt="04-call-next-resident" src="https://github.com/user-attachments/assets/e575d408-f0d2-46ce-9ca1-60d6b84177c1" />
+<img width="2222" height="4096" alt="05-uml-class-diagram" src="https://github.com/user-attachments/assets/2ebde285-cdd3-44cb-998a-8683466d0b34" />
 
 11. Known Limitations
 
