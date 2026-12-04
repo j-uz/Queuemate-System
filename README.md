@@ -122,25 +122,25 @@ The screenshots below show the application's dashboard and example queue operati
 
 Empty Dashboard
 
-![QueueMate empty dashboard](screenshots/01-dashboard-empty.jpeg)
+<img width="1918" height="1005" alt="01-dashboard-empty" src="https://github.com/user-attachments/assets/eae43c44-4af9-4b08-aaa1-4ac570845026" />
 
 Waiting List
 
-![QueueMate waiting list](screenshots/02-waiting-list.jpeg)
+<img width="1918" height="1003" alt="02-waiting-list" src="https://github.com/user-attachments/assets/23488ba0-6bb9-42d4-b959-5690fb99e85b" />
 
 Successful Resident Registration
 
-![QueueMate registration success message](screenshots/03-registration-success.jpeg)
+<img width="1918" height="1006" alt="03-registration-success" src="https://github.com/user-attachments/assets/1aea2905-4f4d-42d5-ae65-809396276e6f" />
 
-### Calling the Next Resident
+Calling the Next Resident
 
-![QueueMate call next resident message](screenshots/04-call-next-resident.jpeg)
+<img width="1918" height="1006" alt="04-call-next-resident" src="https://github.com/user-attachments/assets/24e513b2-5365-4634-bec2-1763e5557915" />
 
 UML Class Diagram
 
 The UML class diagram below shows QueueMate's main classes and their relationships. It includes the `QueueMate` interface class, `QueueManager`, `QueueTicket`, `Resident`, the abstract `BarangayService` class, and its three service subclasses: `ClearanceService`, `ResidencyService`, and `IndigencyService`. It also shows the queue-management relationships and the local record file used to save and load queue data.
 
-![QueueMate UML class diagram](screenshots/05-uml-class-diagram.jpeg)
+<img width="1918" height="1006" alt="04-call-next-resident" src="https://github.com/user-attachments/assets/e575d408-f0d2-46ce-9ca1-60d6b84177c1" />
 
 11. Known Limitations
 
